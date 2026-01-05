@@ -1,0 +1,45 @@
+
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: none;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    height: 100%; 
+}
+
+.card:hover {
+    transform: translateY(-5px) scale(1.02);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+
+.card-img-top {
+    height: 250px;      
+    object-fit: cover;  
+    object-position: center;
+}
+
+
+.card-footer {
+    background-color: transparent;
+    border-top: 1px solid #eee;
+    padding: 1.2rem;
+}
+
+
+.stat-item {
+    font-size: 0.9rem;
+    margin-right: 15px;
+    display: inline-block;
+}
+
+
+.spotify-link {
+    text-decoration: none;
+    color: #1DB954; 
+    font-weight: 500;
+}
+
+.spotify-link:hover {
+    color: #1ed760;
+    text-decoration: underline;
+}

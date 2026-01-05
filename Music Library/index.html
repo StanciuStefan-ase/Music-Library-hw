@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Library Lab</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container my-5">
+        <h1 class="text-center mb-4">My Music Library (open with live server)</h1>
+
+        <div class="row mb-4 g-3 align-items-center">
+            <div class="col-md-6">
+                <input type="text" id="searchInput" class="form-control form-control-lg" placeholder="Search artist or album...">
+            </div>
+            <div class="col-md-6 text-md-end">
+                <div class="btn-group">
+                    <button class="btn btn-outline-secondary" onclick="sortAlbums('artist')">Sort by Artist</button>
+                    <button class="btn btn-outline-secondary" onclick="sortAlbums('album')">Sort by Album</button>
+                    <button class="btn btn-outline-secondary" onclick="sortAlbums('tracks')">Sort by Tracks #</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="row g-4" id="albumGrid">
+            </div>
+    </div>
+
+    <div class="modal fade" id="tracklistModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg"> <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modalTitle">Album Title</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div id="albumStats" class="alert alert-light border mb-3"></div>
+                    
+                    <ul class="list-group list-group-flush" id="modalTracklist">
+                        </ul>
+                </div>
+                <div class="modal-footer">
+                    <a href="#" id="playAllBtn" class="btn btn-success" target="_blank">Play on Spotify</a>
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close Tracklist</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <button id="scrollTopBtn" class="btn btn-primary rounded-circle" style="position: fixed; bottom: 20px; right: 20px; display: none;">↑</button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

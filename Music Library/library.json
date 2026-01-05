@@ -1,0 +1,30 @@
+[
+  {
+    "artist": "Death",
+    "album": "Human",
+    "thumbnail": "human.jpg",
+    "tracks": [
+      { "title": "Flattening of Emotions", "length": "4:29", "url": "https://open.spotify.com/track/2i03huY4DLxMnAB9DV4BOd?si=26978e64bade4a69" },
+      { "title": "See Through Dreams", "length": "4:25", "url": "https://open.spotify.com/track/7audyKMpvgzO3ttY1T0ZLJ?si=027b25e9780e4b57" },
+      { "title": "Cosmic Sea", "length": "4:28", "url": "https://open.spotify.com/track/1JiS9XUED8DGFQfmXPB78L?si=3024d38b247543c0" }
+    ]
+  },
+  {
+    "artist": "Gojira",
+    "album": "From Mars to Sirius",
+    "thumbnail": "gojira.jpg",
+    "tracks": [
+      { "title": "Ocean Planet", "length": "5:33", "url": "https://open.spotify.com/track/6nSKJWDpiNiLgmdofhgRXw?si=f6d781d8d5994a8a" },
+      { "title": "Where Dragons Dwell", "length": "6:55", "url": "https://open.spotify.com/track/2dBTnT6T47pNHeXngkr2Vj?si=1b090a1aa57a4f66" }
+    ]
+  },
+  {
+    "artist": "Meshuggah",
+    "album": "obZen",
+    "thumbnail": "obZen.jpg",
+    "tracks": [
+      { "title": "Combustion", "length": "4:08", "url": "https://open.spotify.com/track/0RuEFlvtdmW3uHMBTfR8fc?si=423647a90c3a45d2" },
+      { "title": "Bleed", "length": "7:22", "url": "https://open.spotify.com/track/3s7ClWpUeQH4B30r2N64Y2?si=b6123efca5394b1c" }
+    ]
+  }
+]
